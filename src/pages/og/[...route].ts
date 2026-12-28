@@ -36,7 +36,6 @@ function pathToTitle(path: string): string {
 
 // OGImageRoute returns a Promise, so we await it
 const { getStaticPaths, GET } = await OGImageRoute({
-  param: 'route',
   pages: pages,
 
   getImageOptions: (path, page) => {
