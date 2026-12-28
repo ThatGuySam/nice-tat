@@ -1,6 +1,5 @@
 import { defineConfig } from 'astro/config';
 
-import tailwind from "@astrojs/tailwind";
 import sitemap from "@astrojs/sitemap";
 import mdx from "@astrojs/mdx";
 // import { beastiesIntegration } from './src/integrations/beasties';
@@ -60,7 +59,6 @@ export default defineConfig({
   // Required for sitemap, canonical URLs, OG images
   site: getSiteUrl(),
   integrations: [
-    tailwind(),
     sitemap(),
     // MDX support for blog posts with components
     mdx(),
